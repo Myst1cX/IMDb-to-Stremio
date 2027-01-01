@@ -11,13 +11,13 @@
 // @grant       none
 // @homepageURL https://github.com/Myst1cX/IMDb-Watch-Download-Subtitles
 // @supportURL  https://github.com/Myst1cX/IMDb-Watch-Download-Subtitles/issues
-// @updateURL   https://raw.githubusercontent.com/Myst1cX/IMDb-Watch-Download-Subtitles/main/stremio/IMDb to Stremio (Fork).user.js
-// @downloadURL https://raw.githubusercontent.com/Myst1cX/IMDb-Watch-Download-Subtitles/main/stremio/IMDb to Stremio (Fork).user.js
+// @updateURL   https://raw.githubusercontent.com/Myst1cX/IMDb-to-Stremio/main/IMDb to Stremio (Fork).user.js
+// @downloadURL https://raw.githubusercontent.com/Myst1cX/IMDb-to-Stremio/main/IMDb to Stremio (Fork).user.js
 // ==/UserScript==
 
 // I REUPLOADED THE ORIGINAL USERSCRIPT AND REDIRECTED ITS RAW URLS TO MY GITHUB REPO. THE ORIGINAL AUTHOR IS CREDITED IN THE METADATA.
 // LINK TO THE ORIGINAL USERSCRIPT: https://greasyfork.org/en/scripts/535374
-// ARCHIVED AT: https://raw.githubusercontent.com/Myst1cX/IMDb-Watch-Download-Subtitles/main/stremio/IMDb to Stremio (Original).user.js
+// ARCHIVED AT: https://raw.githubusercontent.com/Myst1cX/IMDb-to-Stremio/main/IMDb to Stremio (Original).user.js
 
 // THIS USERSCRIPT IS A FORK OF THE ORIGINAL.
 // WHAT THE FORK VERSION CHANGES:
