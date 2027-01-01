@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name        IMDb to Stremio (Original)
 // @namespace   zero404
-// @version     1.0.original
+// @version     1.0.original 
 // @description Adds Stremio App link next to IMDb movie and TV series title.
 // @icon        https://upload.wikimedia.org/wikipedia/commons/7/72/Stremio_logo.png
 // @author      zero404, Myst1cX
