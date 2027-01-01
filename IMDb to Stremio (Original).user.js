@@ -11,13 +11,13 @@
 // @grant       none
 // @homepageURL https://github.com/Myst1cX/IMDb-Watch-Download-Subtitles
 // @supportURL  https://github.com/Myst1cX/IMDb-Watch-Download-Subtitles/issues
-// @updateURL   https://raw.githubusercontent.com/Myst1cX/IMDb-Watch-Download-Subtitles/main/stremio/IMDb to Stremio (Original).user.js
-// @downloadURL https://raw.githubusercontent.com/Myst1cX/IMDb-Watch-Download-Subtitles/main/stremio/IMDb to Stremio (Original).user.js
+// @updateURL   https://raw.githubusercontent.com/Myst1cX/IMDb-to-Stremio/main/IMDb to Stremio (Original).user.js
+// @downloadURL https://raw.githubusercontent.com/Myst1cX/IMDb-to-Stremio/main/IMDb to Stremio (Original).user.js
 // ==/UserScript==
 
 // I REUPLOADED THIS USERSCRIPT HERE AND REDIRECTED THE RAW URLS TO THIS GITHUB REPO. THE ORIGINAL AUTHOR IS CREDITED IN THE METADATA.
 // ORIGINAL LINK: https://greasyfork.org/en/scripts/535374
-// CAN BE FOUND AT: https://raw.githubusercontent.com/Myst1cX/IMDb-Watch-Download-Subtitles/main/stremio/IMDb to Stremio (Original).user.js
+// CAN BE FOUND AT: https://raw.githubusercontent.com/Myst1cX/IMDb-to-Stremio/main/IMDb to Stremio (Original).user.js
 
 (function() {
     'use strict';
